@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+	x:Class="SolarSystemApp.AppShell"
+	xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+	xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+	xmlns:pages="clr-namespace:SolarSystemApp.Pages"
+	xmlns:local="clr-namespace:SolarSystemApp"
+    Shell.FlyoutBehavior="Flyout"
+    FlyoutIcon="moon_w.png">
+
+    <Shell.FlyoutHeader>
+        <Grid HeightRequest="100" BackgroundColor="{StaticResource OffBlack}">
+            <Image Source="moon_w.png" />
+        </Grid>
+    </Shell.FlyoutHeader>
+
+
+    
+    <!--<FlyoutItem Title="Moon phase" Icon="moon_b.png" Route="MoonPhase">
+		<ShellContent 
+			ContentTemplate="{DataTemplate pages:MoonPhasePage}"/>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Sunrise" Icon="sun.png" Route="Sunrise">
+        <ShellContent 
+			ContentTemplate="{DataTemplate pages:SunrisePage}"/>
+    </FlyoutItem>-->
+
+    <FlyoutItem Title="Astronomy" Icon="moon_b.png" Route="Astronomy">
+        <Tab Icon="moon_w.png" Title="Moon Phase" Route="MoonPhase">
+            <ShellContent 
+			    ContentTemplate="{DataTemplate pages:MoonPhasePage}"/>
+        </Tab>
+        <Tab Icon="sun_w.png" Title="Sunrise" Route="Sunrise">
+            <ShellContent 
+			    ContentTemplate="{DataTemplate pages:SunrisePage}"/>
+        </Tab>
+        <Tab Icon="comet_b.png" Title="Bodies" Route="Bodies">
+            <ShellContent 
+			    ContentTemplate="{DataTemplate pages:AstronomicalBodiesPage}"/>
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="About" Icon="question.png" Route="Question">
+        <ShellContent 
+			ContentTemplate="{DataTemplate pages:AboutPage}"/>
+    </FlyoutItem>
+
+</Shell>
